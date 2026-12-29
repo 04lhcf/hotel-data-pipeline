@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 本地配置与采集缓存
+config.json
+页面/
+评论页面/
+fixture/
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
